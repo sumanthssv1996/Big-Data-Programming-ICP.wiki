@@ -50,4 +50,4 @@ part2
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/pe.JPG)
 
 ## Output
-![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/po.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/po.png)
