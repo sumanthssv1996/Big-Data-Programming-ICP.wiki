@@ -14,14 +14,14 @@
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/11.JPG)
 ### Load the data using following command
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/12.JPG)
-### We use the following query for total amount  of petrol in volume  sold by every distributor 
+### We use the following query for total amount  of petrol in volume  sold by every distributor. The total for all the volume sold is calculated based on distributor name.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/13.JPG)
-### In the next query we are displaying the top 10 distributors ID’s for selling petrol and also display the amount of petrol sold in volume by them individually.
-![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/13.JPG)
-### In the next query we are displaying real life 10 distributor name who sold petrol in the least amount
+### In the next query we are displaying the top 10 distributors ID’s for selling petrol and also display the amount of petrol sold in volume by them individually. We are filtering out the top 10 distributors ID based on the vol_Out.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/14.JPG)
-### The constraint to this query is the difference between volume IN and volume Out is illegal in real lifei f greater than 500. As we see all distributors are receiving patrols on every next cycle.
+### In the next query we are displaying real life 10 distributor name who sold petrol in the least amount.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/15.JPG)
+### The constraint to this query is the difference between volume IN and volume Out is illegal in real life if greater than 500. As we see all distributors are receiving patrols on every next cycle.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/16.JPG)
 
 ## Part 2: Based on Olympic Data set
 ### We use the following commands to create the table and load the data from the given data set for Olympics data.
