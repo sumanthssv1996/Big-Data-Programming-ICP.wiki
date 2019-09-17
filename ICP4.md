@@ -38,4 +38,17 @@
 ### The last query is used to show country that got medals for Shooting by year wise classification.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/27.JPG)
 
+## Part 3: Based on Movie Data Set
+### We created 3 tables Movies, Ratings, Users and load data into them.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/31.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/32.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/33.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/34.JPG)
+### We display the names of the movies which come under the genre Action and Drama
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/35.JPG)
+### We give the Movie Id's of the movies whose rating is 5
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/36.JPG)
+### We Give the top 11 Action Movie names whose ratings are average based.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/37.JPG)
 
+[Git Hub link](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/)
