@@ -49,6 +49,6 @@
 ### We give the Movie Id's of the movies whose rating is 5
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/36.JPG)
 ### We Give the top 11 Action Movie names whose ratings are average based.
-![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/37.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/37.PNG)
 
 [Git Hub link](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/)
