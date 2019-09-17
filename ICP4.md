@@ -23,3 +23,19 @@
 ### The constraint to this query is the difference between volume IN and volume Out is illegal in real lifei f greater than 500. As we see all distributors are receiving patrols on every next cycle.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/15.JPG)
 
+## Part 2: Based on Olympic Data set
+### We use the following commands to create the table and load the data from the given data set for Olympics data.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/21.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/22.JPG)
+### The first query is used to list the total number of medals won by each country in swimming. 
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/23.JPG)
+### The second query is used to display real life number of medals India won year wise.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/24.JPG)
+### The third query is used to show the total number of medals each country won display the name along with total medals.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/25.JPG)
+### The fourth query is used to give us the real life number of gold medals each country won.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/26.JPG)
+### The last query is used to show country that got medals for Shooting by year wise classification.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP4/SS/27.JPG)
+
+
