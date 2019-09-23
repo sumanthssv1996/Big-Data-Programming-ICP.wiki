@@ -22,3 +22,24 @@
 ### Export the table from HDFS to Mysql using following command and display the results
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part1/8.JPG)
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part1/9.JPG)
+
+## Part2:
+### Create a table and insert some values into the table and display the contents.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part2/1.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part2/3.JPG)
+### Create a table in Hive
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part2/2.JPG)
+### Export the taable from Mysql to Hive using the following commands
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part2/4.JPG)
+### Display contents of exported table from hive
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part2/5.JPG)
+
+## Part3:
+### Create a table and load the downloaded data into the table
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part2/6.JPG)
+### Running the word count for the table
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part2/7.JPG)
+### Identifying patterns in the table
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part2/8.JPG)
+### Performing statistics for the table
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP5/Documentation/part2/9.JPG)
