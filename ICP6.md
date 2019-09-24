@@ -31,3 +31,27 @@ Films which are directed by Sekhar
 ### Query 5:
 Films which were released on date 2004-10-15
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP6/17.JPG)  
+
+## Part 2
+## Using Books data set
+### Create the collection
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP6/28.JPG)
+### Change the schema and load the data into solr
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP6/21.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP6/22.JPG)
+### Start executing queries
+### Query 1:
+Displaying the books which are in stock
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP6/23.JPG)
+### Query 2:
+Displaying the books whose author is George R.R. Martin and which are in stock
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP6/24.JPG)
+### Query 3:
+Name, author, price of Sci-Fi genre books
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP6/25.JPG)
+### Query 4:
+Details of books whose price is above $6.99 and which are in stock
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP6/26.JPG)
+### Query 5:
+The books which come under the series A Song of Ice and Fire
+![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP6/27.JPG)
