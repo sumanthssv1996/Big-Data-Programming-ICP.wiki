@@ -35,6 +35,6 @@ This query gives us the employee id and hire-date as a result.
 ### Details of employees who are team lead.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP7/9.JPG)
 
-## Query %:
+## Query 5:
 ### Details of employees whose employee id is from 3 to 6.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-ICP/blob/master/ICP7/10.JPG)
